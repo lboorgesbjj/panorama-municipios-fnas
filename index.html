@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Panorama dos Municípios | FNAS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="fnas-panorama-municipios">
+  <header class="pm-header">
+    <div class="pm-header-inner">
+      <div class="pm-brand">
+        <div class="pm-brand-symbol" aria-hidden="true">
+          <span class="pm-shape pm-shape-1"></span>
+          <span class="pm-shape pm-shape-2"></span>
+          <span class="pm-shape pm-shape-3"></span>
+          <span class="pm-shape pm-shape-4"></span>
+        </div>
+        <div class="pm-brand-text">
+          <strong>FNAS</strong>
+          <span>Fundo Nacional de Assistência Social</span>
+        </div>
+      </div>
+
+      <div class="pm-header-tag">
+        Consulta Municipal
+      </div>
+    </div>
+  </header>
+
+  <main class="pm-shell">
+
+    <section class="pm-intro">
+      <div>
+        <span class="pm-kicker">Panorama municipal</span>
+        <h1>Informações dos Municípios</h1>
+        <p>Consulte os dados municipais, compare população e porte entre 2010 e 2022 e filtre os critérios disponíveis na base.</p>
+      </div>
+      <div class="pm-intro-accent" aria-hidden="true"></div>
+    </section>
+
+    <section class="pm-summary">
+      <div class="pm-summary-card">
+        <span>Registros</span>
+        <strong id="pmTotal">5.571</strong>
+        <small>na seleção atual</small>
+      </div>
+      <div class="pm-summary-card">
+        <span>Cumprem CPF</span>
+        <strong id="pmCpf">57,7%</strong>
+        <small>da seleção atual</small>
+      </div>
+      <div class="pm-summary-card">
+        <span>Lei, paridade e plano</span>
+        <strong id="pmLei">73,4%</strong>
+        <small>da seleção atual</small>
+      </div>
+      <div class="pm-summary-card">
+        <span>Fundo</span>
+        <strong id="pmFundo">77,8%</strong>
+        <small>da seleção atual</small>
+      </div>
+    </section>
+
+    <section class="pm-panel">
+      <div class="pm-panel-title">
+        <div>
+          <span class="pm-section-index">01</span>
+          <div>
+            <h2>Consulta por município</h2>
+            <p>Pesquise pelo nome ou combine os filtros abaixo.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="pm-filters pm-filters-main">
+        <div class="pm-field pm-field-search">
+          <label for="pmBusca">Pesquisar município</label>
+          <input id="pmBusca" type="search" placeholder="Ex.: Brasília">
+        </div>
+
+        <div class="pm-field">
+          <label for="pmUf">UF</label>
+          <select id="pmUf">
+            <option value="">Todas</option>
+          </select>
+        </div>
+
+        <div class="pm-field">
+          <label for="pmMunicipio">Município</label>
+          <select id="pmMunicipio">
+            <option value="">Todos</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="pm-filter-divider">
+        <span>Filtrar por situação</span>
+      </div>
+
+      <div class="pm-filters pm-filters-status">
+        <div class="pm-field">
+          <label for="pmFiltroCpf">Cumpre CPF</label>
+          <select id="pmFiltroCpf">
+            <option value="">Todos</option>
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+          </select>
+        </div>
+
+        <div class="pm-field">
+          <label for="pmFiltroLei">Lei, Paridade e Plano</label>
+          <select id="pmFiltroLei">
+            <option value="">Todos</option>
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+          </select>
+        </div>
+
+        <div class="pm-field">
+          <label for="pmFiltroFundo">Fundo</label>
+          <select id="pmFiltroFundo">
+            <option value="">Todos</option>
+            <option value="sim">Sim</option>
+            <option value="nao">Não</option>
+          </select>
+        </div>
+
+        <button class="pm-btn pm-btn-clear" id="pmLimpar" type="button">
+          Limpar filtros
+        </button>
+      </div>
+
+      <div class="pm-detail" id="pmDetail">
+        <div class="pm-detail-head">
+          <div>
+            <span class="pm-detail-label">Município selecionado</span>
+            <h3 id="pmDetailNome">—</h3>
+            <p id="pmDetailUf">—</p>
+          </div>
+          <span class="pm-ibge" id="pmDetailIbge">IBGE —</span>
+        </div>
+
+        <div class="pm-pop-grid">
+          <div class="pm-pop-card">
+            <small>População 2010</small>
+            <strong id="pmPop2010">—</strong>
+            <span id="pmPorte2010">—</span>
+          </div>
+          <div class="pm-pop-card">
+            <small>População 2022</small>
+            <strong id="pmPop2022">—</strong>
+            <span id="pmPorte2022">—</span>
+          </div>
+        </div>
+
+        <div class="pm-criteria">
+          <div class="pm-criterion">
+            <b>Cumpre CPF</b>
+            <span class="pm-status" id="pmStatusCpf">—</span>
+          </div>
+          <div class="pm-criterion">
+            <b>Cumpre Lei, Paridade e Plano em 2025</b>
+            <span class="pm-status" id="pmStatusLei">—</span>
+          </div>
+          <div class="pm-criterion">
+            <b>Fundo: UO e recursos próprios no QDD</b>
+            <span class="pm-status" id="pmStatusFundo">—</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="pm-panel">
+      <div class="pm-panel-title">
+        <div>
+          <span class="pm-section-index">02</span>
+          <div>
+            <h2>Visão geral da base</h2>
+            <p>A tabela acompanha automaticamente todos os filtros aplicados acima.</p>
+          </div>
+        </div>
+        <div class="pm-count" id="pmCount">5.571 registros encontrados</div>
+      </div>
+
+      <div class="pm-table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>IBGE</th>
+              <th>UF</th>
+              <th>Município</th>
+              <th>Pop. 2010</th>
+              <th>Porte 2010</th>
+              <th>Pop. 2022</th>
+              <th>Porte 2022</th>
+              <th>CPF</th>
+              <th>Lei / Paridade / Plano</th>
+              <th>Fundo</th>
+            </tr>
+          </thead>
+          <tbody id="pmTbody"></tbody>
+        </table>
+      </div>
+
+      <div class="pm-pagination">
+        <button class="pm-page-btn" id="pmPrev" type="button">← Anterior</button>
+        <span class="pm-page-info" id="pmPageInfo">Página 1</span>
+        <button class="pm-page-btn" id="pmNext" type="button">Próxima →</button>
+      </div>
+    </section>
+
+    <footer class="pm-footer">
+      <strong>FNAS</strong>
+      <span>Fundo Nacional de Assistência Social</span>
+    </footer>
+
+  </main>
+</div>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

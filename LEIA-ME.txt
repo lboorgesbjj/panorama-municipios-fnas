@@ -1,0 +1,28 @@
+PANORAMA DOS MUNICÍPIOS - FNAS | VERSÃO 2
+
+ARQUIVOS
+- index.html  -> estrutura da página
+- style.css   -> identidade visual FNAS
+- app.js      -> filtros, busca, tabela e paginação
+- dados.js    -> base com os 5.571 registros
+- LEIA-ME.txt -> instruções
+
+NOVIDADES DA VERSÃO 2
+- Cabeçalho institucional com identidade visual FNAS
+- Busca apenas pelo nome do município
+- Filtro por UF
+- Filtro por município
+- Filtro CPF: Todos / Sim / Não
+- Filtro Lei, Paridade e Plano: Todos / Sim / Não
+- Filtro Fundo: Todos / Sim / Não
+- Indicadores do topo recalculam conforme os filtros
+- Tabela acompanha todos os filtros
+
+COMO ABRIR
+1. Extraia todos os arquivos na mesma pasta.
+2. Abra index.html.
+3. No Visual Studio Code, recomenda-se abrir a pasta inteira e usar Live Server.
+
+OBSERVAÇÃO SOBRE A MARCA
+O cabeçalho usa uma composição geométrica baseada na paleta institucional do FNAS.
+Caso queira aplicar o arquivo oficial da logomarca, basta substituir esse símbolo pelo PNG/SVG oficial.
